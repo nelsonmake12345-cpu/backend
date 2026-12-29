@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Agency Name | Study abroad from Nepal</title>
+<meta name="claude:search" content="A website for a study-abroad consultancy serving students in Nepal. Visitors explore destinations, services and the application process, use a command-line terminal, read FAQs and prepare a counselling enquiry. Hacker-terminal style in black and neon green with a boot sequence, animated network and departures board.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f6fb;--ink:#0d1b45;--soft:#e4eaf7;--line:#bfcbe6;--blue:#1d3a9e;--sun:#ffc629;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0a1230;--ink:#e9eeff;--soft:#131e48;--line:#31427a;--blue:#203a94}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0a1230;--ink:#e9eeff;--soft:#131e48;--line:#31427a;--blue:#203a94}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3,.big{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.02;letter-spacing:-.02em;margin:0 0 .4em}
+h1{font-size:clamp(3rem,10vw,7.5rem);font-weight:800}h2{font-size:clamp(2.2rem,5vw,4rem);font-weight:800}h3{font-size:1.5rem}
+a{color:inherit}.w{max-width:1160px;margin:auto;padding-left:22px;padding-right:22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:9;border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px}
+nav{display:flex;gap:20px;align-items:center}nav a{text-decoration:none}nav a:not(.btn):hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--sun);color:#0d1b45;border:0;border-radius:40px;padding:12px 24px;font:600 1rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.ghost{background:none;color:inherit;border:1.5px solid}
+section{padding-top:100px}
+.hero{padding-top:56px}
+.hero h1 span{display:block;animation:up .9s both}.hero h1 span+span{animation-delay:.15s;padding-left:8vw}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:48px;align-items:start}
+.board{background:var(--blue);color:#fff;border-radius:4px 80px 4px 4px;padding:28px;position:relative;overflow:hidden}
+.board button,.row{display:flex;justify-content:space-between;width:100%;background:none;color:inherit;border:0;border-top:1px solid #ffffff40;padding:12px 2px;font:600 1.1rem Figtree,system-ui,sans-serif;cursor:pointer;animation:flip .6s both;transition:padding .2s}
+.board button:hover,.board [aria-pressed=true]{color:var(--sun);padding-left:12px}
+.fly{display:block;animation:fly 8s linear infinite;color:var(--sun);font-size:2rem}
+.tick{overflow:hidden;white-space:nowrap;background:var(--sun);color:#0d1b45;margin-top:80px;padding:14px 0;transform:rotate(-1.5deg)}
+.tick div{display:inline-block;animation:tick 25s linear infinite;font:800 1.6rem 'Bricolage Grotesque',system-ui,sans-serif}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:8px 40px;border-top:2px solid var(--ink);padding:26px 0;transition:padding .3s,background .3s}
+.svc:hover{background:var(--soft);padding-left:18px;padding-right:18px}.svc h3,.svc p{margin:0}
+.mosaic{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
+.story{min-height:340px;padding:26px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:radial-gradient(circle at 80% 15%,#ffc629 0 60px,transparent 61px),var(--blue);border-radius:4px;transition:transform .3s}
+.story:nth-child(2){background:repeating-linear-gradient(135deg,#0d1b45 0 30px,#17286a 30px 60px);margin-top:40px}
+.story:nth-child(3){background:radial-gradient(circle at 50% -20%,#4f78e8 0 220px,#0d1b45 221px)}
+.story:hover{transform:translateY(-8px)}
+ol{list-style:none;padding:0;counter-reset:s}ol li{counter-increment:s;display:flex;gap:24px;border-top:1px solid var(--line);padding:22px 0}
+ol li:before{content:counter(s);font:800 3rem/1 'Bricolage Grotesque',system-ui,sans-serif;min-width:48px}
+.band{background:var(--blue);color:#fff;margin-top:100px;padding-top:70px;padding-bottom:70px}
+.big{font-size:clamp(3rem,7vw,5.5rem);color:var(--sun);margin:0}
+.quote{font-size:1.5rem;border-left:6px solid var(--sun);padding-left:22px;margin:0 0 30px}
+details{border-top:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font-weight:600;font-size:1.15rem}details[open] p{animation:up .4s}
+form{display:grid;gap:12px}input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.cta{background:var(--soft);margin-top:100px;padding-top:70px;padding-bottom:70px}
+footer{background:#0d1b45;color:#fff;padding-top:60px;padding-bottom:40px}
+.js .r{opacity:0;transform:translateY(36px);transition:.8s}.js .r.in{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(50px)}}@keyframes flip{from{opacity:0;transform:rotateX(-90deg)}}
+@keyframes fly{from{transform:translateX(-40px)}to{transform:translateX(min(100vw,500px))}}@keyframes tick{to{transform:translateX(-50%)}}
+@media(max-width:620px){nav a:not(.btn){display:none}.story:nth-child(2){margin:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .r{opacity:1;transform:none}}
+.term{background:#050b1d;color:#b9f6ca;border:1px solid #31427a;border-radius:10px;padding:18px;font:14px/1.7 ui-monospace,Consolas,monospace}
+#log{height:300px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+#cli{display:flex;gap:8px;align-items:center}#cli input{background:none;color:#fff;border:0;border-bottom:1px solid #31427a;border-radius:0;font:16px ui-monospace,Consolas,monospace}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.keys button{background:none;color:#ffc629;border:1px solid #31427a;border-radius:4px;padding:5px 10px;font:inherit;cursor:pointer}
+:root{color-scheme:dark!important;--bg:#050505!important;--ink:#dfeee4!important;--soft:#0b120e!important;--line:#1d4a30!important;--blue:#07150d!important;--sun:#00ff66!important}
+body,h1,h2,h3,.big,.btn,.board button,.tick div,ol li:before,input,select,textarea{font-family:ui-monospace,'Cascadia Code',Consolas,monospace!important}
+body{font-size:15px;background-image:linear-gradient(#00ff660d 1px,transparent 1px),linear-gradient(90deg,#00ff660d 1px,transparent 1px);background-size:44px 44px}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;background:repeating-linear-gradient(transparent 0 3px,#0003 3px 4px),radial-gradient(250px at var(--x,50%) var(--y,30%),#00e5ff14,transparent)}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.45}
+.hero h1{font-size:clamp(2.6rem,9vw,6.5rem);text-transform:uppercase;text-shadow:0 0 18px #00ff6666}
+.hero h1 span{animation:up .9s both,glitch 5s 2s infinite}
+@keyframes glitch{0%,94%,100%{translate:0}95%{translate:-6px;text-shadow:6px 0 #ff3b5c,-6px 0 #00e5ff}97%{translate:5px}}
+.btn{border-radius:2px}.board,.term,.story,.quote{border:1px solid #00ff66;box-shadow:0 0 22px #00ff6630}
+.svc{counter-increment:m;border-color:var(--line)}#services{counter-reset:m}.svc h3:before{content:"[MODULE_0" counter(m) "] ";color:#00e5ff;font-size:.7em;display:block}
+.story,.story:nth-child(n){background:linear-gradient(#00ff6612 1px,transparent 1px) 0 0/100% 14px,#07150d}.story:before{content:"DEMO CASE FILE";color:#ff5c75;margin-bottom:auto}
+footer{background:#000!important;border-top:1px solid #00ff66}
+#boot{position:fixed;inset:0;z-index:30;background:#050505;color:#00ff66;padding:18vh 8vw;white-space:pre-wrap;cursor:pointer;transition:opacity .4s}#boot progress{display:block;width:min(360px,100%);accent-color:#00ff66}
+#typed:after{content:"█";animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+</style></head><body>
+<canvas id="net" aria-hidden="true"></canvas>
+<header><div class="w"><strong class="big" style="font-size:1.3rem;color:inherit">Your Agency Name</strong><nav><a href="#services">Services</a><a href="#journeys">Journeys</a><a href="#faq">FAQ</a><a class="btn" href="#contact">Free counselling</a></nav></div></header>
+<main>
+<div class="hero w"><h1><span>Rewrite your</span><span>future.</span></h1>
+<div class="split"><div><p id="typed" style="color:#00e5ff;min-height:1.6em" aria-hidden="true"></p><p style="font-size:1.15rem">From choosing a course in Kathmandu to landing on campus, we guide students in Nepal through every step of studying abroad.</p><p><a class="btn" href="#contact">[ INITIALIZE APPLICATION ]</a> <a class="btn ghost" href="#process">[ EXPLORE OUR SYSTEM ]</a></p></div>
+<div class="board"><h3>Departures from Kathmandu</h3><span class="fly" aria-hidden="true">✈</span><div id="list"></div><p id="info" aria-live="polite">Choose a country to see what to prepare.</p></div></div></div>
+<div class="tick" aria-hidden="true"><div id="tick"></div></div>
+<section class="w split r" id="about"><h2>Honest advice before any application</h2><div><p style="font-size:1.3rem">A university abroad is one of the biggest decisions a family makes. We start with your grades, budget and goals, then tell you plainly which options are realistic.</p><p>You see each deadline, document and cost in writing, so you and your parents can decide with clear eyes.</p></div></section>
+<section class="w r" id="services"><h2>What we do for you</h2>
+<div class="svc"><h3>Course matching</h3><p>A shortlist that fits your marks, money and career plan.</p></div>
+<div class="svc"><h3>Test preparation</h3><p>A study plan for IELTS, PTE, TOEFL, JLPT or TOPIK.</p></div>
+<div class="svc"><h3>Applications</h3><p>Help organising transcripts and writing a statement in your own voice.</p></div>
+<div class="svc"><h3>Visa file</h3><p>Checks for missing or inconsistent documents, plus interview practice.</p></div>
+<div class="svc"><h3>Before you fly</h3><p>Housing, banking, packing and part-time work rules.</p></div></section>
+<section class="w r" id="journeys"><h2>Three routes students take</h2><p>Illustrative examples, not real client stories.</p><div class="mosaic">
+<article class="story"><h3>After +2, to a bachelor’s</h3><p>Compare foundation and direct entry, sit an English test, then apply with a financial plan.</p></article>
+<article class="story"><h3>Language first, then Japan</h3><p>Build Japanese in Nepal, join a language school, then move to college or university.</p></article>
+<article class="story"><h3>Graduate, to a master’s</h3><p>Match your degree and work experience to courses, and prepare references early.</p></article></div></section>
+<section class="w split r" id="process"><h2>Five steps to campus</h2><ol>
+<li><div><h3>Meet</h3>Share your goals and budget.</div></li><li><div><h3>Shortlist</h3>Choose courses and intakes.</div></li><li><div><h3>Apply</h3>Send tests and documents.</div></li><li><div><h3>Secure</h3>Accept an offer and arrange funds.</div></li><li><div><h3>Fly</h3>Complete your NOC and visa in the order your destination requires.</div></li></ol></section>
+<div class="band r"><div class="w"><h2>Why choose us</h2><div class="split"><p><b>Written costs.</b> Fees are listed before you commit.</p><p><b>No guaranteed-visa promises.</b> Only the embassy or immigration authority decides.</p><p><b>Your application stays yours.</b> We never invent documents or experience.</p></div>
+<p>Sample figures. Replace with your verified numbers before sharing.</p><div class="split"><div><p class="big" data-n="500">500</p>students counselled (sample)</div><div><p class="big" data-n="6">6</p>destinations (sample)</div><div><p class="big" data-n="10">10</p>years of experience (sample)</div></div></div></div>
+<section class="w split r"><h2>Student voices</h2><div><p class="quote">Placeholder: add a real student’s words here, with their permission.</p><p class="quote">Placeholder: add a parent’s experience of your counselling.</p></div></section>
+<section class="w r" id="team"><h2>Operators database</h2><p>Placeholder profiles. Add your real team, photos and links.</p><div class="svc"><p>OP_01 // Lead counsellor</p><p>Name and short biography</p></div><div class="svc"><p>OP_02 // Documentation officer</p><p>Name and short biography</p></div></section>
+<section class="w split r" id="faq"><h2>Questions families ask</h2><div>
+<details><summary>Do I need IELTS?</summary><p>It depends on the country, university and course. Some accept PTE, TOEFL or other proof.</p></details>
+<details><summary>Can you guarantee my visa?</summary><p>No. We help you prepare a complete, truthful file; the authorities make the decision.</p></details>
+<details><summary>What is an NOC?</summary><p>A No Objection Certificate from Nepal’s education ministry, needed to study abroad and send fees.</p></details>
+<details><summary>When should I start?</summary><p>Ideally 8 to 12 months before the intake you want.</p></details></div></section>
+<section class="w r" id="terminal"><h2>Study abroad terminal</h2><p>Type a command or tap one below.</p><div class="term"><div id="log" role="log">Type help to begin.</div><form id="cli" style="display:flex"><span aria-hidden="true">$</span><input id="cmd" aria-label="Command" autocomplete="off" autocapitalize="off" spellcheck="false"></form><div class="keys"><button type="button">help</button><button type="button">destinations</button><button type="button">check japan</button><button type="button">steps</button><button type="button">apply</button><button type="button">clear</button></div></div></section>
+<div class="cta" id="contact"><div class="w split"><div><h2>Where do you want to study?</h2><p>Tell us a little and we will help you plan the next step.</p></div><div>
+<form id="f"><label>Name<input id="n" required maxlength="100"><input id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"></label><label>Phone<input id="p" type="tel" maxlength="30" placeholder="Optional"></label><label>Company (optional)<input id="co" maxlength="120"></label><label>Service<select id="sv" required><option value="">Choose a service</option><option>Course matching</option><option>Test preparation</option><option>Applications</option><option>Visa file</option><option>Before you fly</option></select></label><label>Email<input id="e" type="email" required></label><label>Yearly budget<input id="b" placeholder="Optional, in NPR"></label><label>Country<select id="c"><option>Not sure yet</option></select></label><label>Your question<textarea id="q" rows="4" required minlength="10" maxlength="4000"></textarea></label><button class="btn">[ TRANSMIT REQUEST ]</button></form>
+<div id="out" hidden><p role="status" id="st" style="white-space:pre-line"></p></div></div></div></div>
+</main>
+<footer><div class="w split"><div><h2>Your Agency Name</h2><a class="btn" href="#contact">Start your application</a></div><div>Office address: add here<br>Phone: add number<br>Email: nelsonparajuli818@gmail.com<br>Facebook, Instagram, TikTok: add your links</div></div></footer>
+<script>
+document.documentElement.classList.add('js');
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const d={Australia:"Prepare an English score, proof of funds and clear study reasons.",Japan:"Prepare Japanese study (JLPT or NAT) and a financial sponsor.","South Korea":"Prepare TOPIK or an English score, plus bank proof.",Canada:"Prepare an offer letter, proof of funds and a language score.","United Kingdom":"Prepare for a CAS, proof of funds and English evidence.","United States":"Prepare for an I-20, funding proof and a visa interview."};
+Object.keys(d).forEach((k,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML=k+'<span aria-hidden="true">✈</span>';b.style.animationDelay=.3+i*.1+'s';b.setAttribute('aria-pressed','false');b.onclick=()=>{document.querySelectorAll('#list button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('info').textContent=d[k];$('c').value=k};$('list').append(b);$('c').add(new Option(k))});
+$('tick').textContent=(Object.keys(d).join(' ✈ ')+' ✈ ').repeat(2);
+if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');o.unobserve(e.target);if(!calm)e.target.querySelectorAll('[data-n]').forEach(el=>{let s;const step=t=>{s=s||t;const p=Math.min((t-s)/1400,1);el.textContent=Math.round(p*el.dataset.n);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}));document.querySelectorAll('.r').forEach(e=>o.observe(e))}else document.documentElement.classList.remove('js');
+if(!calm){document.querySelectorAll('.btn').forEach(b=>{b.onpointermove=e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.x-r.width/2)*.2}px,${(e.clientY-r.y-r.height/2)*.3}px)`};b.onpointerleave=()=>b.style.transform=''});
+addEventListener('scroll',()=>{const h=document.querySelector('.hero h1');h.style.transform=`translateY(${Math.min(scrollY*.12,40)}px)`},{passive:true})}
+let busy=false;
+$('f').onsubmit=async e=>{e.preventDefault();if(busy)return;busy=true;const btn=$('f').querySelector('button'),s=$('st');btn.disabled=true;$('out').hidden=false;
+let n=0;const spin=()=>s.textContent='> TRANSMITTING'+'.'.repeat(n++%4);spin();const t=setInterval(spin,300);
+try{const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(20000),body:JSON.stringify({name:$('n').value,email:$('e').value,company:$('co').value,phone:$('p').value,service:$('sv').value,budget:$('b').value,country:$('c').value,message:$('q').value,website:$('hp').value})});
+const j=await r.json();if(!r.ok||!j.ok)throw 0;clearInterval(t);s.textContent='[TRANSMISSION SUCCESSFUL]\nYour message has been delivered.\nOur team will establish contact soon.';$('f').reset()}
+catch(err){clearInterval(t);s.textContent='[TRANSMISSION FAILED]\nUnable to send your message. Please try again.'}
+busy=false;btn.disabled=false}
+const past=[];let at=0;
+function run(raw){const v=raw.trim();if(!v)return;past.push(v);at=past.length;const [c,...a]=v.toLowerCase().split(/\s+/),name=a.join(' '),k=Object.keys(d).find(x=>x.toLowerCase()===name);let out;
+if(c==='clear'){$('log').textContent='';return}
+const go={about:'about',services:'services',projects:'journeys',team:'team',contact:'contact'};
+if(go[c]){out='Opening '+c+'...';$(go[c]).scrollIntoView()}
+else if(c==='whoami')out='visitor // future international student';
+else if(c==='status')out='Terminal: running\nDestinations loaded: '+Object.keys(d).length;
+else if(c==='help')out='about services projects team contact\nwhoami            who you are\nstatus            terminal status\ndestinations      list countries\ncheck <country>   what to prepare\nsteps             application process\napply             go to the enquiry form\nclear             empty the screen';
+else if(c==='destinations')out=Object.keys(d).join('\n');
+else if(c==='check'){out=k?d[k]:'Country not found. Run destinations to see the list.';if(k)$('c').value=k}
+else if(c==='steps')out='meet -> shortlist -> apply -> secure -> fly';
+else if(c==='apply'){out='Opening the enquiry form...';$('contact').scrollIntoView();$('n').focus({preventScroll:true})}
+else out='Unknown command. Run help.';
+$('log').append('\n$ '+v+'\n'+out);$('log').scrollTop=$('log').scrollHeight}
+$('cli').onsubmit=e=>{e.preventDefault();run($('cmd').value);$('cmd').value=''};
+$('cmd').onkeydown=e=>{if(e.key!=='ArrowUp'&&e.key!=='ArrowDown')return;e.preventDefault();at=Math.max(0,Math.min(past.length,at+(e.key==='ArrowUp'?-1:1)));$('cmd').value=past[at]||''};
+document.querySelectorAll('.keys button').forEach(b=>b.onclick=()=>run(b.textContent));
+const cmds=['help','about','services','projects','team','contact','status','whoami','destinations','check ','steps','apply','clear'];
+$('cmd').addEventListener('keydown',e=>{const v=$('cmd').value,m=v&&cmds.find(x=>x.startsWith(v)&&x!==v);if(e.key==='Tab'&&m){e.preventDefault();$('cmd').value=m}});
+const line='> scanning universities for your profile...';let i=0;if(calm)$('typed').textContent=line;else{const t=setInterval(()=>{$('typed').textContent=line.slice(0,++i);if(i>=line.length)clearInterval(t)},55)}
+if(!calm){const o=document.createElement('div');o.id='boot';o.setAttribute('aria-hidden','true');const s=document.createElement('div'),p=document.createElement('progress');p.max=5;o.append(s,p);document.body.append(o);const end=()=>{o.style.opacity=0;setTimeout(()=>o.remove(),400)};o.onclick=end;['SYSTEM INITIALIZING...','CONNECTING TO SERVER...','LOADING STUDY MODULES...','ESTABLISHING CONNECTION...','ACCESS GRANTED.'].forEach((x,n)=>setTimeout(()=>{s.textContent+=x+'\n';p.value=n+1},n*380));setTimeout(end,2100)}
+const cv=$('net'),g=cv.getContext('2d');let W,H;const size=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight};size();addEventListener('resize',size);
+const pts=Array.from({length:innerWidth<700?30:70},()=>({x:Math.random()*W,y:Math.random()*H,v:.2+Math.random()*.7,c:Math.random()<.5?'0':'1'}));
+function draw(){g.clearRect(0,0,W,H);g.fillStyle=g.strokeStyle='#00ff66';g.font='13px monospace';pts.forEach((a,n)=>{a.y=(a.y+a.v)%H;g.fillText(a.c,a.x,a.y);for(let j=n+1;j<pts.length;j++){const b=pts[j],q=Math.hypot(a.x-b.x,a.y-b.y);if(q<120){g.globalAlpha=1-q/120;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke();g.globalAlpha=1}}});if(!calm)requestAnimationFrame(draw)}draw();
+addEventListener('pointermove',e=>{document.body.style.setProperty('--x',e.clientX+'px');document.body.style.setProperty('--y',e.clientY+'px')},{passive:true});
+</script></body></html>

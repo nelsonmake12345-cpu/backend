@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Inquiry admin</title>
+<style>body{background:#050505;color:#dfeee4;font:15px monospace;max-width:760px;margin:auto;padding:16px}input,select,button{background:#000;color:#0f6;border:1px solid #0f6;padding:8px;font:inherit}article{border:1px solid #1d4a30;padding:12px;margin:12px 0;overflow-wrap:anywhere}pre{white-space:pre-wrap;color:#fff}</style>
+<h1>Inquiries</h1><form id="f"><input id="p" type="password" placeholder="Admin password" required> <button>Log in</button></form>
+<p><button id="prev">Newer</button> <button id="next">Older</button> <span id="s"></span></p><div id="list"></div>
+<script>
+let pass='',page=0;const $=i=>document.getElementById(i);
+const el=(t,x)=>{const e=document.createElement(t);if(x)e.textContent=x;return e};
+async function api(q,o={}){const r=await fetch('/api/admin/inquiries?'+q,{...o,headers:{Authorization:'Bearer '+pass,'Content-Type':'application/json'}});if(!r.ok)throw new Error(r.status);return r.json()}
+async function load(){try{const rows=await api('page='+page);$('s').textContent=rows.length?'Page '+(page+1):'No inquiries';$('list').replaceChildren(...rows.map(x=>{const a=el('article'),sel=el('select'),del=el('button','Delete');
+for(const v of ['pending','contacted','completed'])sel.add(new Option(v,v,false,v===x.status));
+sel.onchange=()=>api('id='+x.id,{method:'PATCH',body:JSON.stringify({status:sel.value})}).catch(load);
+del.onclick=()=>{if(confirm('Delete this inquiry?'))api('id='+x.id,{method:'DELETE'}).then(load)};
+a.append(el('h3',x.name),el('p',`${x.email} | ${x.phone||'-'} | ${x.company||'-'}`),el('p',`${x.service} | ${x.country} | ${x.budget||'-'}`),el('p',`${new Date(x.created_at).toLocaleString()} | email: ${x.email_status}`),el('pre',x.message),sel,' ',del);return a}))}catch(e){$('s').textContent='Could not load ('+e.message+')';$('list').replaceChildren()}}
+$('f').onsubmit=e=>{e.preventDefault();pass=$('p').value;page=0;load()};
+$('prev').onclick=()=>{if(page){page--;load()}};$('next').onclick=()=>{page++;load()};
+</script>
